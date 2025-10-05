@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Hàm đảo ngược</title>
+        <body>
+        <script>
+            function SoNguyen(Nhap){
+                this.Nhap=Nhap;
+                this.InSoNguyen=function(){
+                    with(document){
+                        write("Số nguyên ban đầu: "+Nhap+"<br>");
+                    }
+                }
+                this.DaoNguoc = function(){
+                   var n =this.Nhap;
+                   var soDao =0;
+                   while(n>0){
+                    var du= n% 10;
+                    soDao = soDao*10 +du;
+                    n = Math.floor(n/10);
+                   }
+                   document.write("Số sau khi đảo ngược: " + soDao + "<br>");
+           }
+            }
+            var sv1= new SoNguyen(123456);
+            sv1.InSoNguyen();
+            sv1.DaoNguoc();
+        </script>
+        </body>
+    </head>
+</html>

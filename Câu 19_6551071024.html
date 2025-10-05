@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Máy tính</title>
+    </head>
+    <body>
+        <script>
+            function tinhlaiDon(TienGoc,LaiSuat,Nam){
+                var p = TienGoc*(1+LaiSuat *Nam);
+                   
+                return Math.round(p *100)/100;
+            }
+            var TienGoc = parseFloat(prompt("Nhập số tiền góc: "));
+            var LaiSuat = parseFloat(prompt("Nhập lãi suất hàng năm (%): ")) / 100;
+            var Nam = parseInt(prompt("Nhập số năm: "));
+            var tongTien = tinhlaiDon(TienGoc,LaiSuat,Nam);
+            document.write("Số tiền gốc: " + TienGoc + "<br>");
+            document.write("Lãi suất hàng năm: " + LaiSuat + "<br>");
+            document.write("Số năm: " + Nam + "<br>");
+            document.write("<b>Tổng số tiền sau " + Nam + " năm: " + tongTien + "</b>");
+        </script>
+    </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Học sinh</title>
+    </head>
+    <body>
+    <script>
+        function Student(Name, NumberID, Gender){
+            this.Name = Name;
+            this.NumberID = NumberID;
+            this.Gender = Gender; 
+            this.InThongTin=InThongTin;
+        function InThongTin(){
+            with(document){
+             write("Tên : "+this.Name+"<br>"); 
+             write("Mã số : "+this.NumberID+"<br>"); 
+             write("Giới tính: "+this.Gender+"<br>"); 
+        }
+        }
+    }
+        var sv1 = new Student ("Nguyễn Trường Giang","6551071024","Nam");
+        sv1.InThongTin();
+    </script>
+    </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Số nguyên tố</title>
+    </head>
+    <body>
+        <script>
+            function soNguyenTo(x){
+                if(x<=1)
+                return false;
+                for(var i = 2;i*i<=x;i++){
+                    if(x%i == 0)
+                    return false;
+                }
+                return true;
+            }
+          function lietKeSoNguyenTo(n){
+            document.write("Các số nguyên tố nhỏ hơn  "+n+" là: <br>");
+            for(var i =2;i<n;i++){
+                if(soNguyenTo(i)){
+                    document.write(i+" ");
+                }
+            }
+          }
+          var sv1 =new lietKeSoNguyenTo(30);
+          sv1.lietKeSoNguyenTo();
+        </script>
+    </body>
+</html>

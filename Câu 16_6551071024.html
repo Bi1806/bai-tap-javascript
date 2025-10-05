@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+    <script>
+        function HinhTru(radius,height){
+            this.radius = radius;
+            this.height = height;
+            this.InThongTin=function(){
+                with(document){
+                    write("radius: "+this.radius+"<br>");
+                    write("heigt: "+this.height+"<br>");
+                }
+            }
+            this.DienTichToanPhan=function(){
+                  return 2 * Math.PI * this.radius * this.radius
+                       + 2 * Math.PI * this.radius * this.height;
+            }
+        }
+       var  sv1 = new HinhTru(10,15);
+       document.write("Thông tin ban đầu: <br>")
+        sv1.InThongTin();
+        sv1.height = 30;
+       document.write("Thông tin sau khi được cập nhật: <br> ");
+       sv1.InThongTin();
+       document.write("Diện tích toàn phần của hình trụ: "+sv1.DienTichToanPhan()+"<br> ");
+    </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Math</title>
+    </head>
+    <body>
+        <script>
+            function binary(nhiPhan){
+               var ketQua =0;
+               var doDai = nhiPhan.length;
+               for(var i =0;i<doDai;i++){
+                var bit =parseInt(nhiPhan.charAt(doDai - 1 -i));
+                ketQua +=bit * Math.pow(2,i);
+               }
+             return ketQua;
+                }
+                var np = "11011011"; 
+    document.write("Số nhị phân: " + np + "<br>");
+    document.write("Số thập phân: " + binary(np));
+        </script>
+    </body>
+</html>

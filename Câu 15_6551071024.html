@@ -1,0 +1,29 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>User</title>
+    </head>
+    <body>
+        <script>
+            function User(Name,Age,Surname){
+                this.Name=Name;
+                this.Age=Age;
+                this.Surname=Surname;
+                this.InThongTin=function(){
+                with(document){
+                    write("Name: "+this.Name+"<br>");
+                    write("Age: "+this.Age+"<br>");
+                    write("Surname: "+this.Surname+"<br>");
+
+                }
+            }
+        }
+        var sv1 = new User("Max",20,"Lee");
+        document.write("Thông tin ban đầu:<br>");
+        sv1.InThongTin();
+        sv1.Age =30;
+        document.write("Thông tin khi được cập nhật:<br>");
+        sv1.InThongTin();
+        </script>
+    </body>
+    </html>

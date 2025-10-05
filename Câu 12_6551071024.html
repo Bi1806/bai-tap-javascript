@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tính giá trị</title>
+    </head>
+    <body>
+    <script>
+        function TinhMu(b,n){
+            return Math.pow(b,n);
+        }
+        function TinhMuNhanh(b,n){
+            var ketQua = 1;
+            for(var i = 1; i<=n;i++){
+                ketQua = ketQua * b;
+            }
+              return ketQua;
+        }
+        var b = 2;
+        var n = 5;
+        document.write("Giá trị của b mũ n là: "+TinhMu(b,n)+"<br>");
+        document.write("Giá trị của b mũ n là: (Cách 2) "+TinhMuNhanh(b,n)+"<br>");
+    </script>
+    </body>
+</html>

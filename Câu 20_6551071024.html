@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ngày</title>
+    </head>
+    <body>
+        <script>
+            var now = new Date();
+            var ngay ="";
+            ngay ="Hôm nay là ngày "+now.getDate();
+            ngay +=" Tháng "+(now.getMonth()+1);
+            ngay +=" Năm " +now.getFullYear();
+            ngay +=" Giờ: "+now.getHours();
+            ngay += ":"+now.getMinutes();
+            ngay += ":"+now.getSeconds();
+            alert(ngay);
+        </script>
+    </body>
+</html>

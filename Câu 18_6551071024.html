@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Giai thừa</title>
+    </head>
+    <body>
+        <script>
+            function GiaiThua(n){
+                 n = Math.floor(Math.abs(n));
+                if (n===0) return 1;
+                var ketQua =1;
+                for (var i =1;i<=n;i++){
+                    ketQua = ketQua *i;
+                }
+                return ketQua;
+            }
+            var n =5;
+            document.write("giai thừa của "+n+" là : "+GiaiThua(n)+"<br>");
+        </script>
+    </body>
+</html>
